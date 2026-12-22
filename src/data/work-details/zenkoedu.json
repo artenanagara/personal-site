@@ -26,7 +26,7 @@
     "content": [
         {
             "type": "full-width-image",
-            "src": "/images/works/zenkoedu/hero-cafe-laptop.webp",
+            "src": "/images/works/zenkoedu/hero-study-laptop.webp",
             "aspectRatio": "aspect-[16/9]"
         },
         {
@@ -47,7 +47,7 @@
                 {
                     "src": "/images/works/zenkoedu/student-phone.webp",
                     "span": "col-span-1",
-                    "alt": "Student practising on an iPhone while taking notes"
+                    "alt": "Student reading a Zenko tryout question on an iPhone"
                 },
                 {
                     "src": "/images/works/zenkoedu/cover.webp",

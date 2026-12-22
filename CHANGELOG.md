@@ -10,7 +10,7 @@ Format dan aturan: `~/Documents/AGENTS.md` bagian Changelog. Terbaru di atas.
 - `gallery-grid`: field opsional `alt` dan `caption` per gambar; caption "Mockup" dipakai di billboard dan poster Zenko
 - Banner profil Behance 3200 × 410, gaya sama dengan banner LinkedIn
 ### Diubah
-- Case study Zenko: cover dan foto pembuka diganti foto aktivitas yang cerah dan natural; gambar komponen (alur, peta soal, pilihan jawaban, nilai subtes, pembahasan) disusun ulang supaya tidak terpotong
+- Case study Zenko: cover, foto pembuka, dan foto HP diganti foto aktivitas natural dengan biru Zenko, warna pendamping, dan ukuran perangkat yang wajar; gambar komponen (alur, peta soal, pilihan jawaban, nilai subtes, pembahasan) disusun ulang supaya tidak terpotong
 - Banner LinkedIn, banner Behance, dan cover Dribbble: "UI Kit Maker" diganti "UI Kit Creator", PNG dirender ulang
 ### Dihapus
 - Folder `exports/` (banner LinkedIn, banner Behance, cover Dribbble) dipindah ke `~/Documents/Personal/social/{linkedin,behance,dribbble}/`, karena isinya aset profil sosial, bukan bagian situs
