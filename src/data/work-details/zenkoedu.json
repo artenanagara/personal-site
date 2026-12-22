@@ -26,7 +26,7 @@
     "content": [
         {
             "type": "full-width-image",
-            "src": "/images/works/zenkoedu/hero-exam-room.webp",
+            "src": "/images/works/zenkoedu/hero-cafe-laptop.webp",
             "aspectRatio": "aspect-[16/9]"
         },
         {
@@ -45,9 +45,9 @@
             "columns": 3,
             "items": [
                 {
-                    "src": "/images/works/zenkoedu/student-context.webp",
+                    "src": "/images/works/zenkoedu/student-phone.webp",
                     "span": "col-span-1",
-                    "alt": "Student taking notes beside a laptop in a library"
+                    "alt": "Student practising on an iPhone while taking notes"
                 },
                 {
                     "src": "/images/works/zenkoedu/cover.webp",
