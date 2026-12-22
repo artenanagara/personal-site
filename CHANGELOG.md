@@ -6,6 +6,8 @@ Format dan aturan: `~/Documents/AGENTS.md` bagian Changelog. Terbaru di atas.
 
 ## [Belum dirilis]
 ### Ditambah
+- Case study Zenko: 29 gambar baru (foto mockup buatan AI + UI asli Zenko, iPhone dengan status bar dan Dynamic Island, MacBook Pro dengan notch), termasuk thumb dan mockup di daftar works
+- `gallery-grid`: field opsional `alt` dan `caption` per gambar; caption "Mockup" dipakai di billboard dan poster Zenko
 - Banner profil Behance 3200 × 410, gaya sama dengan banner LinkedIn
 ### Diubah
 - Banner LinkedIn, banner Behance, dan cover Dribbble: "UI Kit Maker" diganti "UI Kit Creator", PNG dirender ulang

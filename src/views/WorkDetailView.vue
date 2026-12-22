@@ -135,10 +135,12 @@ const pointText = (point) => (typeof point === 'string' ? point : point.text);
             v-for="(item, idx) in section.items"
             :key="idx"
             :data-reveal="(idx % 2) * 120"
-            class="overflow-hidden rounded-[4px] bg-hairline"
             :class="galleryItemClass(item.span, section.columns)"
           >
-            <img v-if="item.src && item.src.startsWith('/')" :src="item.src" :alt="`${project.title} detail`" loading="lazy" class="h-auto w-full" />
+            <div class="overflow-hidden rounded-[4px] bg-hairline">
+              <img v-if="item.src && item.src.startsWith('/')" :src="item.src" :alt="item.alt || `${project.title} detail`" loading="lazy" class="h-auto w-full" />
+            </div>
+            <p v-if="item.caption" class="mono-label mt-3 text-graphite">{{ item.caption }}</p>
           </div>
         </div>
       </template>

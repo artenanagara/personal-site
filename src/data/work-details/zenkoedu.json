@@ -26,7 +26,7 @@
     "content": [
         {
             "type": "full-width-image",
-            "src": "/images/works/zenkoedu/lead.webp",
+            "src": "/images/works/zenkoedu/hero-exam-room.webp",
             "aspectRatio": "aspect-[16/9]"
         },
         {
@@ -42,10 +42,32 @@
         },
         {
             "type": "gallery-grid",
+            "columns": 3,
             "items": [
                 {
-                    "src": "/images/works/zenkoedu/packages.webp",
-                    "span": "col-span-4"
+                    "src": "/images/works/zenkoedu/student-context.webp",
+                    "span": "col-span-1",
+                    "alt": "Student taking notes beside a laptop in a library"
+                },
+                {
+                    "src": "/images/works/zenkoedu/cover.webp",
+                    "span": "col-span-1",
+                    "alt": "Zenko home page on an iPhone held in one hand"
+                },
+                {
+                    "src": "/images/works/zenkoedu/phone-answer-sheet.webp",
+                    "span": "col-span-1",
+                    "alt": "Zenko package page on an iPhone, on top of paper answer sheets"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/home-desktop.webp",
+                    "span": "col-span-4",
+                    "alt": "Zenko home page with search and popular exams"
                 }
             ]
         },
@@ -59,12 +81,55 @@
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/zenkoedu/home-hero.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/banner-real-exam.webp",
+                    "span": "col-span-4",
+                    "alt": "Practice should feel like the real exam"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "columns": 3,
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/laptop-chair.webp",
+                    "span": "col-span-1",
+                    "alt": "Zenko home page on a MacBook Pro, on a blue school chair"
                 },
                 {
-                    "src": "/images/works/zenkoedu/categories.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/search-zoom.webp",
+                    "span": "col-span-1",
+                    "alt": "Zenko search field for exams, topics, and tutors"
+                },
+                {
+                    "src": "/images/works/zenkoedu/exam-targets.webp",
+                    "span": "col-span-1",
+                    "alt": "Exams on Zenko: SKD CPNS, UTBK-SNBT, TKA, PPPK, BUMN"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/catalogue.webp",
+                    "span": "col-span-4",
+                    "alt": "Zenko catalogue with filters and package cards"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/package-card.webp",
+                    "span": "col-span-2",
+                    "alt": "Zenko package card"
+                },
+                {
+                    "src": "/images/works/zenkoedu/tablet-catalogue.webp",
+                    "span": "col-span-2",
+                    "alt": "Zenko catalogue on a tablet"
                 }
             ]
         },
@@ -84,22 +149,15 @@
                     "text": "A timed CBT room with a question map, a 'Ragu-ragu' flag for questions to revisit, and instant scores per subtest."
                 }
             ],
-            "image": "/images/works/zenkoedu/exam.webp"
+            "image": "/images/works/zenkoedu/laptop-desk.webp"
         },
         {
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/zenkoedu/flow.webp",
-                    "span": "col-span-4"
-                },
-                {
-                    "src": "/images/works/zenkoedu/card.webp",
-                    "span": "col-span-2"
-                },
-                {
-                    "src": "/images/works/zenkoedu/cbt-intro.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/flow-find-measure-focus.webp",
+                    "span": "col-span-4",
+                    "alt": "Three steps: find, measure, focus"
                 }
             ]
         },
@@ -107,16 +165,64 @@
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/zenkoedu/mobile.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/question-map.webp",
+                    "span": "col-span-2",
+                    "alt": "Question map with answered, flagged, and open questions"
                 },
                 {
-                    "src": "/images/works/zenkoedu/result.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/answer-options.webp",
+                    "span": "col-span-2",
+                    "alt": "Answer options with one selected"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/cbt-exam-room.webp",
+                    "span": "col-span-4",
+                    "alt": "Zenko exam room with a passage, timer, and question map"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/subtest-score.webp",
+                    "span": "col-span-2",
+                    "alt": "Score per subtest against the passing grade, sample data"
                 },
                 {
-                    "src": "/images/works/zenkoedu/cbt-modal.webp",
-                    "span": "col-span-4"
+                    "src": "/images/works/zenkoedu/answer-review.webp",
+                    "span": "col-span-2",
+                    "alt": "Answer review with the correct option in green"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/result-summary.webp",
+                    "span": "col-span-4",
+                    "alt": "Result page with scores and subtest analysis"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/phone-pedestal.webp",
+                    "span": "col-span-2",
+                    "alt": "Zenko exam room on an iPhone"
+                },
+                {
+                    "src": "/images/works/zenkoedu/mobile-screens.webp",
+                    "span": "col-span-2",
+                    "alt": "Home, catalogue, and exam room on mobile"
                 }
             ]
         },
@@ -140,16 +246,57 @@
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/zenkoedu/typo.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/tutor-builder.webp",
+                    "span": "col-span-4",
+                    "alt": "Form for tutors to create a package"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "columns": 3,
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/brand-tile.webp",
+                    "span": "col-span-1",
+                    "alt": "Zenko logo mark"
                 },
                 {
-                    "src": "/images/works/zenkoedu/colors.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/zenkoedu/typography.webp",
+                    "span": "col-span-1",
+                    "alt": "Plus Jakarta Sans and Playfair Display Italic"
                 },
                 {
-                    "src": "/images/works/zenkoedu/mockup.webp",
-                    "span": "col-span-4"
+                    "src": "/images/works/zenkoedu/palette.webp",
+                    "span": "col-span-1",
+                    "alt": "Zenko colour palette"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/component-spec.webp",
+                    "span": "col-span-4",
+                    "alt": "Answer option with its measurements"
+                }
+            ]
+        },
+        {
+            "type": "gallery-grid",
+            "items": [
+                {
+                    "src": "/images/works/zenkoedu/bus-stop-mockup.webp",
+                    "span": "col-span-2",
+                    "alt": "Mockup of a Zenko billboard at a bus stop",
+                    "caption": "Mockup"
+                },
+                {
+                    "src": "/images/works/zenkoedu/metro-poster-mockup.webp",
+                    "span": "col-span-2",
+                    "alt": "Mockup of a Zenko poster in a metro station",
+                    "caption": "Mockup"
                 }
             ]
         }
