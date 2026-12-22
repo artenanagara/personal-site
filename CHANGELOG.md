@@ -6,6 +6,10 @@ Format dan aturan: `~/Documents/AGENTS.md` bagian Changelog. Terbaru di atas.
 
 ## [Belum dirilis]
 ### Ditambah
+- Cover Zenko jadi tangan mengisi lembar jawaban dengan stopwatch, cover Greenprobolinggo jadi aktivitas memungut botol (tanpa orang), cover Pickin jadi foto cetak yang digantung di taman dengan jepit hati
+- Case study Greenprobolinggo: 19 gambar baru (layar UI digambar ulang dari desain asli + foto mockup buatan AI), cover dan hover baru, copy dirapikan, `alt` per gambar
+- Judul case study yang panjang (Greenprobolinggo) mengecil otomatis supaya tidak terpotong
+- Beranda: bagian Selected work jadi grid card bergaya agency; satu card per work dengan cover dan cover kedua saat hover (di layar sentuh muncul otomatis saat card di tengah layar), lebar card bergantian tiap baris
 - Case study Zenko: 29 gambar baru (foto mockup buatan AI + UI asli Zenko, iPhone dengan status bar dan Dynamic Island, MacBook Pro dengan notch), termasuk thumb dan mockup di daftar works
 - `gallery-grid`: field opsional `alt` dan `caption` per gambar; caption "Mockup" dipakai di billboard dan poster Zenko
 - Banner profil Behance 3200 × 410, gaya sama dengan banner LinkedIn

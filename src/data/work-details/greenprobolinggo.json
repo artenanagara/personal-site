@@ -2,8 +2,8 @@
     "id": "greenprobolinggo",
     "title": "Greenprobolinggo",
     "category": "Dashboard",
-    "subtitle": "One dashboard for a city's waste bank data and finances.",
-    "description": "GreenProbolinggo is a web dashboard for running waste banks across Probolinggo City. Admins and Customers work in the same system, so waste records, savings, and withdrawals stay organized and easy to check.",
+    "subtitle": "Waste deposits, savings, and withdrawals in one place.",
+    "description": "Greenprobolinggo is a web dashboard for waste banks in Probolinggo City, where residents bring in sorted waste and earn savings from it. Admins record each deposit and handle withdrawals. Customers check their balance and see what their waste is worth.",
     "metadata": [
         {
             "label": "Role",
@@ -32,63 +32,94 @@
             "type": "text-block",
             "label": "Problem",
             "heading": "Waste bank records lived on paper.",
-            "content": "Records were kept by hand. Updates were slow, data was scattered, and transactions were hard to look up. Customers had no easy way to see their savings or what their waste could earn.",
+            "content": "Every deposit was written down by hand. Updates were slow, data was scattered, and past transactions were hard to find. Customers had no easy way to check their savings or know what their waste could earn.",
             "goals": [
-                "Replace manual records with one organized system.",
-                "Give Admins and Customers each a clear view of their own data.",
-                "Let Customers see what their waste is worth."
+                "Move manual records into one organized system.",
+                "Give Admins and Customers a clear view of their own data.",
+                "Show Customers what their waste is worth."
             ]
         },
         {
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/greenprobolinggo/dashboard-half.webp",
-                    "span": "col-span-4"
+                    "src": "/images/works/greenprobolinggo/sorted-waste.webp",
+                    "span": "col-span-2",
+                    "alt": "Hands sorting plastic bottles, cardboard, cans, and glass into groups"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/brand-tile.webp",
+                    "span": "col-span-2",
+                    "alt": "Greenprobolinggo logo mark in white on green"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/dashboard-full.webp",
+                    "span": "col-span-4",
+                    "alt": "Customer dashboard with savings, waste types, and monthly deposits"
                 }
             ]
         },
         {
             "type": "text-block",
             "label": "Challenge",
-            "heading": "Two roles, very different users.",
-            "content": "Admins handle waste entries, customers, categories, and money every day. Customers just want to check their balance. Many users have little digital experience, so neither view could feel like accounting software."
+            "heading": "Two roles, very different needs.",
+            "content": "Admins work with deposits, customers, and money every day. Customers mostly want to check a balance. Many have little digital experience, so the dashboard could not feel like accounting software."
         },
         {
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/greenprobolinggo/login.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/greenprobolinggo/two-roles.webp",
+                    "span": "col-span-4",
+                    "alt": "Admin and Customer menus side by side"
                 },
                 {
-                    "src": "/images/works/greenprobolinggo/card.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/greenprobolinggo/customer-laptop.webp",
+                    "span": "col-span-2",
+                    "alt": "Man checking his waste savings on a laptop at home"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/stat-cards.webp",
+                    "span": "col-span-2",
+                    "alt": "Cards for total savings, deposit income, and total waste"
                 }
             ]
         },
         {
             "type": "text-block",
             "style": "split",
-            "image": "/images/works/greenprobolinggo/history.webp",
+            "image": "/images/works/greenprobolinggo/receive-lines.webp",
             "label": "Solution",
-            "heading": "One dashboard, a view for each role.",
-            "content": "Admins get one workspace for customers, waste entries, categories, withdrawals, and transaction history. Customers get a simpler view: their activity, withdrawal requests, and an income simulation that estimates what they can earn. Navigation works the same in both, so the system only has to be learned once."
+            "heading": "One system, a view for each role.",
+            "content": "Admins record a deposit line by line, with the type, weight, and price of each item, then approve withdrawals from a single list. Customers see their savings first, estimate income before a deposit, and request a withdrawal with a short form. Both views share the same navigation and layout, so there is only one system to learn."
         },
         {
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/greenprobolinggo/form.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/greenprobolinggo/receive-waste.webp",
+                    "span": "col-span-4",
+                    "alt": "Admin form for recording a new waste deposit"
                 },
                 {
-                    "src": "/images/works/greenprobolinggo/table.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/greenprobolinggo/income-calculator.webp",
+                    "span": "col-span-2",
+                    "alt": "Calculator that estimates income from plastic waste"
                 },
                 {
-                    "src": "/images/works/greenprobolinggo/new.webp",
-                    "span": "col-span-4"
+                    "src": "/images/works/greenprobolinggo/withdrawal-form.webp",
+                    "span": "col-span-2",
+                    "alt": "Savings withdrawal form with cash and bank transfer options"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/withdrawal-approvals.webp",
+                    "span": "col-span-4",
+                    "alt": "Withdrawal requests with an approve button on each row"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/transactions.webp",
+                    "span": "col-span-4",
+                    "alt": "Deposit and withdrawal history table"
                 }
             ]
         },
@@ -96,7 +127,7 @@
             "type": "text-block",
             "label": "Result",
             "heading": "Designed end to end, not yet built.",
-            "content": "The full design for both roles was finished in one month. The project stopped before development.",
+            "content": "I finished the full design for both roles in one month. The project stopped before development, so there are no usage results to report.",
             "points": [
                 {
                     "title": "Status",
@@ -104,7 +135,7 @@
                 },
                 {
                     "title": "Scope",
-                    "text": "Admin and Customer dashboards, including withdrawals and an income simulation."
+                    "text": "Admin and Customer dashboards, from deposits and withdrawals to an income simulation."
                 }
             ]
         },
@@ -112,16 +143,29 @@
             "type": "gallery-grid",
             "items": [
                 {
-                    "src": "/images/works/greenprobolinggo/pie.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/greenprobolinggo/waste-types.webp",
+                    "span": "col-span-2",
+                    "alt": "Donut chart of waste by type"
                 },
                 {
-                    "src": "/images/works/greenprobolinggo/sidebar.webp",
-                    "span": "col-span-2"
+                    "src": "/images/works/greenprobolinggo/palette.webp",
+                    "span": "col-span-2",
+                    "alt": "Green colour palette used across the dashboard"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/monthly-chart.webp",
+                    "span": "col-span-4",
+                    "alt": "Bar chart of average monthly deposits by waste type"
+                },
+                {
+                    "src": "/images/works/greenprobolinggo/login.webp",
+                    "span": "col-span-4",
+                    "alt": "Login page with a dashboard preview"
                 },
                 {
                     "src": "/images/works/greenprobolinggo/mockup.webp",
-                    "span": "col-span-4"
+                    "span": "col-span-4",
+                    "alt": "Greenprobolinggo dashboard on a laptop"
                 }
             ]
         }

@@ -25,6 +25,12 @@ const galleryItemClass = (span, columns) => {
   return 'col-span-1';
 };
 
+// Long one-word titles cannot wrap, so they step down a size to stay inside the page
+const titleSize = computed(() => {
+  const longestWord = Math.max(...props.project.title.split(' ').map((word) => word.length));
+  return longestWord > 12 ? 'text-[clamp(2.5rem,11.5vw,11.5rem)]' : 'text-[clamp(3.5rem,13vw,13rem)]';
+});
+
 // Points can be plain strings or { title, text }
 const pointText = (point) => (typeof point === 'string' ? point : point.text);
 </script>
@@ -38,7 +44,7 @@ const pointText = (point) => (typeof point === 'string' ? point : point.text);
         <span class="mx-2">/</span>{{ project.category }}
       </p>
 
-      <h1 data-reveal data-reveal-lines class="mt-6 text-[clamp(3.5rem,13vw,13rem)] leading-[0.86] tracking-[-0.06em]">
+      <h1 data-reveal data-reveal-lines class="mt-6 leading-[0.86] tracking-[-0.06em]" :class="titleSize">
         <span class="line-mask"><span style="--d: 100ms">{{ project.title }}</span></span>
       </h1>
 
